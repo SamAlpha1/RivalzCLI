@@ -42,8 +42,10 @@ install_cli() {
 }
 
 update_cli() {
+  # Reinstalling the pinned package name through npm refreshes the global CLI.
+  # Do not hide updater failures or report success after a failed update.
   install_cli
-  rivalz update-version || true
+  echo "Rivalz CLI updated via npm."
 }
 
 run_cli() {
