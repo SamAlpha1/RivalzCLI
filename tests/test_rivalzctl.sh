@@ -9,7 +9,7 @@ mkdir -p "$TMP/bin"
 cat >"$TMP/bin/node" <<'SH'
 #!/usr/bin/env bash
 if [[ "${1:-}" == "-p" ]]; then
-  printf '%s\n' "${FAKE_NODE_VERSION:-20.0.0}"
+  printf '%s\n' "${FAKE_NODE_VERSION:-20.0.0}" | cut -d. -f1
 else
   printf '%s\n' "${FAKE_NODE_VERSION:-20.0.0}"
 fi
