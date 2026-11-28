@@ -11,7 +11,9 @@ chmod +x rivalzctl.sh
 ./rivalzctl.sh run
 ```
 
-`check` is read-only. `install` and `update` install the npm package globally and may require sudo.
+`check` is read-only. `install` and `update` install the npm package globally and may require sudo. The helper requires Node.js 20 or newer and returns a failure if npm installation fails; it never reports a successful install after a failed command.
+
+Run the mocked shell safety tests with `bash tests/test_rivalzctl.sh`.
 
 Wallet and node configuration are entered directly into the Rivalz CLI when it runs; this repository does not store them.
 
