@@ -8,7 +8,7 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: bash -n rivalzctl.sh tests/test_rivalzctl.sh
       - run: bash tests/test_rivalzctl.sh
       - run: bash rivalzctl.sh check
